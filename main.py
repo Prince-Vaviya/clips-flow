@@ -31,11 +31,15 @@ def get_credentials():
 
 def upload_file():
     creds = get_credentials()
+    FOLDER_ID = "1VI2s9AFr2mBmN4vzsyZEYPt0vh10woZp"
+    FILE_NAME = "clip1.mp4"
+    CONTENT_TYPE = "video/mp4"
+
 
     try:
         service = build("drive", "v3", credentials=creds)
-        file_metadata = {"name": "clip1.mp4"}
-        media = MediaFileUpload("clip1.mp4", mimetype = "video/mp4")
+        file_metadata = {"name": FILE_NAME, "parents":[FOLDER_ID]}
+        media = MediaFileUpload(FILE_NAME, mimetype = CONTENT_TYPE)
 
         file = (
             service.files()
