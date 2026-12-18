@@ -1,3 +1,6 @@
 *.json
+*.db
 .venv/
 .python-version
+clips/
+__pycache__

@@ -1,0 +1,21 @@
+{
+  "clip1.mp4": [
+    {
+      "start_time": "01:25",
+      "end_time": "02:40",
+      "sframe": ["lava", "cherry-blossom"]
+    },
+    {
+      "start_time": "03:10",
+      "end_time": "03:45",
+      "sframe": ["waterfall"]
+    }
+  ],
+  "clip2.mp4": [
+    {
+      "start_time": "00:10",
+      "end_time": "00:55",
+      "sframe": ["sunrise"]
+    }
+  ]
+}
